@@ -97,10 +97,6 @@ The dates come from the files of the run. The protocol was not registered in pub
 - New recordings repeat attacks that also occur in training. Unseen attacks were not tested.
 - The labels are derived from rules. The rule for DDoS overlaps with one input.
 
-## Use of AI
-
-An AI assistant (Claude, Anthropic) was used to plan the experiments, write the code, compute the statistics, search the literature and code the audited articles. The author is responsible for the content.
-
 ## Licence
 
 - Code: MIT (`LICENSE`).

@@ -1,0 +1,11 @@
+testbed,check,change,low,high
+DataSense,"95% interval, recordings drawn",0.1020,0.0900,0.1225
+DataSense,"95% interval, whole attacks drawn",0.1020,0.0902,0.1357
+DataSense,"95% interval, recordings and seeds drawn",0.1020,0.0845,0.1270
+DataSense,range when any one recording is left out,0.1020,0.0996,0.1070
+DataSense,range when any one attack is left out,0.1020,0.0973,0.1170
+CICIoT2023,"95% interval, recordings drawn",0.1025,0.0903,0.1186
+CICIoT2023,"95% interval, whole attacks drawn",0.1025,0.0838,0.1265
+CICIoT2023,"95% interval, recordings and seeds drawn",0.1025,0.0862,0.1233
+CICIoT2023,range when any one recording is left out,0.1025,0.1005,0.1072
+CICIoT2023,range when any one attack is left out,0.1025,0.0936,0.1131

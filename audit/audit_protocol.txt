@@ -1,0 +1,37 @@
+ONLINE RESOURCE 1: RULES OF THE AUDIT
+
+1. Rules fixed on 24 December 2026, before the audit began
+   Period      1 January 2024 to 24 December 2026
+   Inclusion   (a) the article trains a network intrusion or attack detector with federated learning;
+               (b) it simulates its clients from public traffic data and reports detection scores;
+               (c) its full text can be read in the source (wording adapted when the source changed, see 2).
+   Exclusion   reviews, position papers, articles without experiments, in-vehicle CAN data only, host logs only.
+   Stop        25 included articles. With fewer than 15, the audit would have been dropped.
+   Codes       client_unit          rows, uniform | rows, label skew | device, site or dataset | recording | not stated or unclear
+                                    (if an article uses several, the one of its main comparison counts)
+               test_data            rows, random or stratified | separated by time or device | not stated or ratio only
+               local_only_baseline  yes, if clients that train alone are scored | no
+               repeated_runs        the number of repetitions | not stated
+
+2. Change of the source, made before any article was coded
+   The first source was an index of machine-learning papers (Lacuna), searched with "federated learning network
+   intrusion detection" and "federated intrusion detection non-IID IoT traffic". It returned about nine eligible papers.
+   The source was therefore replaced by PubMed and PubMed Central:
+   Query       "federated learning"[Title/Abstract] AND "intrusion detection"[Title/Abstract]
+   Order       publication date, newest first
+
+3. Flow
+   106 articles found; the 50 newest screened; 12 reviews; 8 without full text in PubMed Central;
+   30 opened; 5 did not meet the criteria; 25 included.
+
+4. Opened and not included
+   PMC13649743  Yoganand 2026, https://doi.org/10.3389/frai.2026.1910483: no intrusion detector trained; trust scores in a vehicle simulation
+   PMC13611776  Aydin 2026, https://doi.org/10.3390/s26185775: federated training described but not run
+   PMC13346090  Manivannan 2026, https://doi.org/10.3389/frai.2026.1850560: no federated clients in the experiments
+   PMC13503730  Alkhattabi 2026, https://doi.org/10.1038/s41598-026-55893-z: clients share anomaly scores only, no federated training
+   PMC13486514  Alamgir 2026, https://doi.org/10.1038/s41598-026-55727-y: no federated learning in the experiments
+
+5. Coding
+   An AI assistant (Claude, Anthropic) searched the full texts for the relevant passages, read these and set the codes.
+   "None found" means that a search for the usual terms gave no such baseline. There was no second coder.
+   The columns ending in _basis in audit.csv describe in short words what each code rests on.

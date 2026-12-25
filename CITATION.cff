@@ -1,0 +1,16 @@
+cff-version: 1.2.0
+message: If you use this code or these results, please cite this repository.
+title: "Shared recordings and federated intrusion detection: code, client partitions and results"
+type: software
+authors:
+  - family-names: Mobeen
+    given-names: Chaudary Ahmad
+version: 1.0.0
+date-released: 2026-12-26
+license: MIT
+keywords:
+  - federated learning
+  - intrusion detection
+  - Internet of Things
+  - data leakage
+  - evaluation methodology

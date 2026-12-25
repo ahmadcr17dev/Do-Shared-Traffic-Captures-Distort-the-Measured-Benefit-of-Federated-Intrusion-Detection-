@@ -1,0 +1,6 @@
+check,testbed,change,ci95_low,ci95_high
+"duplicates kept, alpha 0.3",DataSense,0.1102,0.0961,0.1238
+learning rates tuned on the exclusive arm,DataSense,0.0918,0.0832,0.1105
+"second model (CNN), alpha 0.3",DataSense,0.0851,0.0703,0.0978
+"second model (CNN), alpha 0.3",CICIoT2023,0.1143,0.0990,0.1319
+each arm with its own tuned rates,DataSense,0.0941,0.0845,0.1137

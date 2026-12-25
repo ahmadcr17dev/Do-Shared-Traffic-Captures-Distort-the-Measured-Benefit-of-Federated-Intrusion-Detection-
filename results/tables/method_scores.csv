@@ -1,0 +1,13 @@
+testbed,method,shared,exclusive
+DataSense,local,0.8418,0.7338
+DataSense,fedavg,0.9886,0.9827
+DataSense,fedprox,0.9857,0.9831
+DataSense,fedadam,0.9877,0.9800
+DataSense,fedper,0.9534,0.9427
+DataSense,centralised,0.9889,0.9889
+CICIoT2023,local,0.8951,0.7874
+CICIoT2023,fedavg,0.9931,0.9879
+CICIoT2023,fedprox,0.9931,0.9870
+CICIoT2023,fedadam,0.9926,0.9832
+CICIoT2023,fedper,0.9898,0.9799
+CICIoT2023,centralised,0.9936,0.9936

@@ -1,0 +1,5 @@
+testbed,alpha,recordings_and_blocks,clients_per_recording_shared,classes_per_client,smallest_client,largest_client,attack_recordings_per_client_exclusive,attack_recordings_per_client_shared
+DataSense,0.3,882,9.7,3.9,2488,67257,41.2,406.1
+DataSense,5.0,882,10.0,5.0,6888,34106,41.2,412.0
+CICIoT2023,0.3,1438,8.0,3.4,1437,71002,23.8,228.2
+CICIoT2023,5.0,1438,9.9,4.0,8568,34765,23.8,238.0

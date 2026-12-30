@@ -1,0 +1,66 @@
+{
+  "date": "2026-12-29",
+  "status": "written after the first study was analysed and before any run of this notebook",
+  "reason": "a check of stored predictions showed that most of the change of the gain lies in attack types that a client never saw",
+  "arms": {
+    "exclusive": "whole recordings",
+    "types": "rows dealt at random inside each attack type; client x attack type counts equal those of the exclusive arm",
+    "shared": "rows dealt at random inside each class"
+  },
+  "attack_type": "first folder of the recording name in the release, for example DOS-SYN-FLOOD-PORT-80",
+  "recording_part": "G(exclusive) - G(types)",
+  "attack_type_part": "G(types) - G(shared)",
+  "primary": "both parts on new recordings, mean over both alphas and all seeds, for each testbed; 95% paired bootstrap over recordings",
+  "rule": "a part counts as negligible when its 90% interval lies inside +/-0.02, the margin of the first study",
+  "learning_rates": "frozen values of the first study, no new tuning",
+  "stages": {
+    "types": {
+      "methods": [
+        "local",
+        "fedavg"
+      ],
+      "arms": [
+        "exclusive",
+        "types",
+        "shared"
+      ]
+    },
+    "common_scaling": {
+      "methods": [
+        "local_common"
+      ],
+      "arms": [
+        "exclusive",
+        "types",
+        "shared"
+      ]
+    },
+    "two_classes": {
+      "methods": [
+        "local",
+        "fedavg"
+      ],
+      "arms": [
+        "exclusive",
+        "types",
+        "shared"
+      ]
+    },
+    "clients": {
+      "testbed": "iiot2025",
+      "k": [
+        5,
+        20
+      ],
+      "methods": [
+        "local",
+        "fedavg"
+      ],
+      "arms": [
+        "exclusive",
+        "types",
+        "shared"
+      ]
+    }
+  }
+}

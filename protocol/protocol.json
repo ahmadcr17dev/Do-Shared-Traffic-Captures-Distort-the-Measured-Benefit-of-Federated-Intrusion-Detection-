@@ -1,0 +1,190 @@
+{
+ "protocol_date": "2026-12-23",
+ "protocol": {
+  "date": "2026-12-23",
+  "data": "IoT-PRISM release 1.3, doi:10.5281/zenodo.24382005, CC BY 4.0",
+  "clients": 10,
+  "alphas": [
+   0.3,
+   5.0
+  ],
+  "seeds": [
+   0,
+   1,
+   2,
+   3,
+   4
+  ],
+  "rounds": 50,
+  "local_epochs": 1,
+  "batch": 512,
+  "hidden": [
+   256,
+   128
+  ],
+  "methods": [
+   "local",
+   "fedavg",
+   "fedprox",
+   "fedadam",
+   "fedper"
+  ],
+  "train_rows": 200000,
+  "seen_share": 0.15,
+  "min_recordings": 30,
+  "min_recordings_train": 20,
+  "testbeds": {
+   "iiot2025": {
+    "zip": "iiot2025_v13.zip",
+    "min_classes": 4,
+    "classes": [
+     "Benign",
+     "DDoS",
+     "DoS",
+     "Reconnaissance",
+     "Spoofing"
+    ]
+   },
+   "ciciot2023": {
+    "zip": "ciciot2023_v13.zip",
+    "min_classes": 3,
+    "classes": [
+     "Benign",
+     "DDoS",
+     "DoS",
+     "Mirai"
+    ]
+   }
+  },
+  "pilot": {
+   "testbed": "iiot2025",
+   "alpha": 0.3,
+   "seeds": [
+    0,
+    1,
+    2
+   ],
+   "f1_range": [
+    0.6,
+    0.99
+   ],
+   "max_shared_gap": 0.01,
+   "max_sd": 0.03
+  },
+  "equivalence_margin": 0.02,
+  "additions": {
+   "fixed_at": "2026-12-25T03:06:29+05:00",
+   "mixing": {
+    "testbed": "iiot2025",
+    "levels": [
+     0.25,
+     0.5
+    ],
+    "alphas": [
+     0.3,
+     5.0
+    ],
+    "methods": [
+     "local",
+     "fedavg"
+    ]
+   },
+   "tuning_check": {
+    "testbed": "iiot2025",
+    "alphas": [
+     0.3,
+     5.0
+    ],
+    "methods": [
+     "local",
+     "fedavg"
+    ]
+   },
+   "second_model": {
+    "testbeds": [
+     "iiot2025",
+     "ciciot2023"
+    ],
+    "alphas": [
+     0.3
+    ],
+    "methods": [
+     "local",
+     "fedavg"
+    ],
+    "channels": [
+     16,
+     32
+    ],
+    "kernels": [
+     7,
+     5
+    ],
+    "strides": [
+     4,
+     3
+    ],
+    "hidden": 64
+   }
+  }
+ },
+ "decisions": {
+  "fixed_on": "2026-12-24",
+  "label_column": "label_behaviour, mapped to attack categories",
+  "recording": "one PCAP piece (capture/piece); a benign capture is cut into 60 s blocks by its minute column",
+  "test_set_new": "test-side rows of recordings that have no training-side rows",
+  "test_set_cut": "test-side rows of recordings that the release cuts in time, so they also have training rows; scored separately; new + cut together are the release's whole test side",
+  "test_set_seen": "random 15% of the training-side rows, removed from training",
+  "history_filter": "none: the 180 inputs do not depend on history, as in the release's own 180-input run",
+  "row_caps": "two caps per testbed: attack rows per recording, and benign rows per recording or 60 s block; chosen so that attack and benign traffic each supply half of the training rows",
+  "attack_share": 0.5,
+  "duplicates": "two rows are duplicates when all 180 inputs and the class are equal; one randomly chosen copy is kept on each side of the split, so that no recording is favoured; the row caps are applied afterwards, at random",
+  "inputs": "signed log1p, then standardisation; missing values set to the mean; clipped to +/-10",
+  "scaler": "federated and centralised models: sums over clients; local-only: the client's own sums",
+  "optimiser": "AdamW, weight decay 1e-4, state restarted every epoch in all methods, so local-only training is FedAvg without the averaging",
+  "learning_rate": "cosine decay over the rounds, from the tuned value to about zero, the same in all methods",
+  "weight_decay": 0.0001,
+  "clip": 10.0,
+  "partition_redraw": "targets are redrawn until every client has at least 1,000 rows and 2 classes",
+  "min_client_rows": 1000,
+  "min_client_classes": 2,
+  "scored_model": "final round; no early stopping and no selection on test data",
+  "tuning": {
+   "testbed": "iiot2025",
+   "seed": 9001,
+   "alpha": 0.3,
+   "holdout_recordings": 0.15,
+   "lr": [
+    0.0003,
+    0.001,
+    0.003
+   ],
+   "prox_mu": [
+    0.001,
+    0.01,
+    0.1
+   ],
+   "server_lr": [
+    0.003,
+    0.01,
+    0.03
+   ],
+   "rule": "best macro-F1 on held-out training recordings; a best value at the edge extends the list, at most twice"
+  },
+  "fedadam": {
+   "beta1": 0.9,
+   "beta2": 0.99,
+   "tau": 0.001
+  },
+  "data_seed": 20261223,
+  "additions": {
+   "mixing": "a random share of the rows of each class has its client labels shuffled within the class; 0% is the exclusive arm and 100% the shared arm; the rows drawn at 25% are among those drawn at 50%; client x class counts never change",
+   "tuning_check": "the same grid, rule, seed and held-out recordings as the main tuning, but on the exclusive arm; both arms are then run again with these settings, only for the methods whose chosen learning rate differs",
+   "second_model": "one-dimensional CNN over the 180 inputs in the order of the release: two convolutions, one hidden layer, layer normalisation, GELU; its learning rates come from the main tuning procedure on the shared arm",
+   "order": "the additions start only after all 240 main runs are finished"
+  }
+ },
+ "protocol_sha256": "62b50d9a0a8d284b29ec0c655e863b3d1c4434eb0d578f6923c78c1939800764",
+ "run_start": "2026-12-25T13:16:23+00:00",
+ "run_end": "2026-12-25T17:28:06+00:00"
+}

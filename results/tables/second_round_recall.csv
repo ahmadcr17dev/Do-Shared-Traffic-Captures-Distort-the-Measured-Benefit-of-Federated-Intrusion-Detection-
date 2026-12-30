@@ -1,0 +1,25 @@
+testbed,attack_type,method,arm,recall
+CICIoT2023,held,fedavg,exclusive,0.9951
+CICIoT2023,held,fedavg,shared,0.9963
+CICIoT2023,held,fedavg,types,0.9956
+CICIoT2023,held,local,exclusive,0.9779
+CICIoT2023,held,local,shared,0.9946
+CICIoT2023,held,local,types,0.9947
+CICIoT2023,not held,fedavg,exclusive,0.9424
+CICIoT2023,not held,fedavg,shared,0.9690
+CICIoT2023,not held,fedavg,types,0.9427
+CICIoT2023,not held,local,exclusive,0.4569
+CICIoT2023,not held,local,shared,0.8228
+CICIoT2023,not held,local,types,0.4664
+DataSense,held,fedavg,exclusive,0.9890
+DataSense,held,fedavg,shared,0.9931
+DataSense,held,fedavg,types,0.9923
+DataSense,held,local,exclusive,0.9766
+DataSense,held,local,shared,0.9917
+DataSense,held,local,types,0.9928
+DataSense,not held,fedavg,exclusive,0.9707
+DataSense,not held,fedavg,shared,0.9771
+DataSense,not held,fedavg,types,0.9745
+DataSense,not held,local,exclusive,0.4780
+DataSense,not held,local,shared,0.7480
+DataSense,not held,local,types,0.5050

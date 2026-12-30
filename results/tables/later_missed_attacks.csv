@@ -1,0 +1,9 @@
+testbed,method,alpha,missed_percent_shared,missed_percent_exclusive
+DataSense,fedavg,0.30,0.85,1.01
+DataSense,fedavg,5.00,0.68,0.74
+DataSense,local,0.30,7.44,17.57
+DataSense,local,5.00,0.77,4.33
+CICIoT2023,fedavg,0.30,0.37,0.32
+CICIoT2023,fedavg,5.00,0.33,0.29
+CICIoT2023,local,0.30,7.29,20.90
+CICIoT2023,local,5.00,0.52,2.87

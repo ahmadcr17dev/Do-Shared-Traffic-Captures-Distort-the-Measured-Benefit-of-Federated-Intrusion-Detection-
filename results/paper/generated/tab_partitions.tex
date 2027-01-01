@@ -1,0 +1,39 @@
+%% written by generate_latex_results.py
+\begin{table}[!htbp]
+\caption{What a Client Holds, Mean over Ten Clients and Five Seeds}
+\label{tab:partitions}
+\footnotesize
+\centering
+
+\begin{tblr}{width=\textwidth,colsep=4pt,colspec={X[1.05,l] X[0.35,c] X[1.25,l] X[1.2,c] X[1.25,c] X[0.75,c] X[1.6,c]},hlines,vlines,rowsep=1pt,rows={valign=m},cells={font=\footnotesize},}
+\textbf{Testbed} & \textbf{$\alpha$} & \textbf{Arm} & \textbf{Recordings\textsuperscript{a}} & \textbf{Attack Types\textsuperscript{a}} & \textbf{Classes} & \textbf{Rows per Client\textsuperscript{b}} \\
+DataSense & 0.3 & Shared & 289 & 51 & 3.9 & 2{,}488 to 67{,}257 \\
+ &  & Type-matched & 194 & 15 & 3.9 & 2{,}488 to 67{,}257 \\
+ &  & Exclusive & 41 & 15 & 3.9 & 2{,}488 to 67{,}257 \\
+ &  & Clusters & 160 & 23 & 3.9 & 2{,}488 to 67{,}257 \\
+ & 5 & Shared & 408 & 74 & 5.0 & 6{,}888 to 34{,}106 \\
+ &  & Type-matched & 309 & 20 & 5.0 & 6{,}888 to 34{,}106 \\
+ &  & Exclusive & 41 & 20 & 5.0 & 6{,}888 to 34{,}106 \\
+ &  & Clusters & 221 & 29 & 5.0 & 6{,}888 to 34{,}106 \\
+CICIoT2023 & 0.3 & Shared & 192 & 16 & 3.4 & 1{,}437 to 71{,}002 \\
+ &  & Type-matched & 119 & 8 & 3.4 & 1{,}437 to 71{,}002 \\
+ &  & Exclusive & 24 & 8 & 3.4 & 1{,}437 to 71{,}002 \\
+ &  & Clusters & 106 & 10 & 3.4 & 1{,}437 to 71{,}002 \\
+ & 5 & Shared & 238 & 19 & 4.0 & 8{,}568 to 34{,}765 \\
+ &  & Type-matched & 185 & 12 & 4.0 & 8{,}568 to 34{,}765 \\
+ &  & Exclusive & 24 & 12 & 4.0 & 8{,}568 to 34{,}765 \\
+ &  & Clusters & 141 & 13 & 4.0 & 8{,}568 to 34{,}765 \\
+N-BaIoT & 0.3 & Shared & 35 & 7 & 2.3 & 2{,}274 to 81{,}653 \\
+ &  & Type-matched & 20 & 4 & 2.3 & 2{,}274 to 81{,}653 \\
+ &  & Exclusive & 6 & 4 & 2.3 & 2{,}274 to 81{,}653 \\
+ &  & Clusters & 31 & 6 & 2.3 & 2{,}274 to 81{,}653 \\
+ & 5 & Shared & 51 & 10 & 3.0 & 8{,}778 to 34{,}841 \\
+ &  & Type-matched & 25 & 5 & 3.0 & 8{,}778 to 34{,}841 \\
+ &  & Exclusive & 6 & 5 & 3.0 & 8{,}778 to 34{,}841 \\
+ &  & Clusters & 42 & 8 & 3.0 & 8{,}778 to 34{,}841 \\
+\end{tblr}
+
+\vspace{3pt}
+\footnotesize
+\textsuperscript{a} Attack rows only. The training rows cover 74 attack types in DataSense, 19 in CICIoT2023 and 10 in N-BaIoT. \textsuperscript{b} Smallest to largest client, all rows. The type-and-block arm has the attack rows of the type-matched and the benign rows of the exclusive arm.
+\end{table}

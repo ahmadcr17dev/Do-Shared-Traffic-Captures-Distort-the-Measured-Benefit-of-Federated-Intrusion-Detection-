@@ -1,0 +1,201 @@
+{
+ "title": "Hidden Attack Types Distort the Measured Benefit of Federated Intrusion Detection: A Matched-Partition Study on IoT Traffic",
+ "objective": "measure how much of the federated gain is hidden when rows are dealt to clients, find out what causes it, and test a rule that repairs it",
+ "date": "2026-12-31",
+ "status": "written after the second round was analysed and before any run of this notebook; not registered in public",
+ "questions": {
+  "RQ1": "How much does the measured federated gain change when clients hold exclusive recordings instead of dealt rows, and how much of this is due to attack types and how much to recordings?",
+  "RQ2": "Does the answer hold on traffic of another laboratory, with one class for all floods, with other federated methods and with other numbers of clients?",
+  "RQ3": "Can rows be dealt by clusters, without recording identifiers or attack types, so that clients give the gain of exclusive clients?"
+ },
+ "arms": {
+  "shared": "rows dealt at random inside each class",
+  "types": "attack rows dealt at random inside each attack type, with the client x type counts of the exclusive arm; benign rows dealt at random",
+  "types_blocks": "attack rows as in the arm types; benign rows as in the exclusive arm (whole blocks)",
+  "exclusive": "whole recordings and whole benign blocks",
+  "clusters": "rows of each attack class are clustered without labels and dealt cluster by cluster; benign rows as in the shared arm"
+ },
+ "contrasts": {
+  "whole": [
+   "exclusive",
+   "shared"
+  ],
+  "type_part": [
+   "types",
+   "shared"
+  ],
+  "recording_part": [
+   "exclusive",
+   "types"
+  ],
+  "attack_recording_part": [
+   "exclusive",
+   "types_blocks"
+  ],
+  "benign_block_part": [
+   "types_blocks",
+   "types"
+  ],
+  "cluster_change": [
+   "clusters",
+   "shared"
+  ],
+  "cluster_minus_exclusive": [
+   "clusters",
+   "exclusive"
+  ],
+  "cluster_minus_types": [
+   "clusters",
+   "types"
+  ]
+ },
+ "primary": "type_part and recording_part on new recordings for each testbed, FedAvg against local-only, mean over both alphas and all seeds, 95% paired bootstrap over recordings",
+ "rule": "a difference is above zero (below zero) when its 95% interval is; it is negligible when its 90% interval lies inside +/-0.02 and relevant when that interval lies outside",
+ "hypotheses": {
+  "H1": "type_part is above zero on N-BaIoT",
+  "H2": "type_part is more than half of the whole change on N-BaIoT (read only if the whole change is above zero)",
+  "H3": "type_part is above zero when models are trained with DoS and DDoS as one class, on both older testbeds",
+  "H4": "cluster_minus_exclusive is negligible on each testbed"
+ },
+ "title_rule": "the title is contradicted if type_part is not above zero on N-BaIoT and H3 fails on both older testbeds",
+ "clusters": {
+  "per_class": 50,
+  "also": [
+   20,
+   100
+  ],
+  "method": "k-means on the scaled inputs of the training pool, one fit per class",
+  "seed": 31,
+  "iterations": 30,
+  "sample": 40000
+ },
+ "nbaiot": {
+  "source": "Meidan et al. 2018, UCI Machine Learning Repository, doi:10.24432/C5RC8J, CC BY 4.0; Kaggle copy mkashifn/nbaiot-dataset",
+  "laboratory": "Ben-Gurion University",
+  "spec": {
+   "zip": null,
+   "min_classes": 3,
+   "classes": [
+    "Benign",
+    "Gafgyt",
+    "Mirai"
+   ]
+  },
+  "recording": "one file, that is, one attack on one device; a benign file is cut into blocks of 500 consecutive rows",
+  "attack_type": "attack name in the file name, for example gafgyt.tcp",
+  "test_files_per_type": 2,
+  "block_rows": 500,
+  "benign_test_share": 0.3,
+  "gap_blocks": 1,
+  "inputs": "all 115 published inputs; every one summarises recent traffic, so no history-free set exists",
+  "split_seed": 2018
+ },
+ "learning_rates": "frozen values of the first round for all testbeds, no new tuning",
+ "convergence": "macro-F1 on new recordings every 5 rounds for seed 0 of the main stage; for plots only, never used to choose a model",
+ "stages": {
+  "main": {
+   "testbeds": [
+    "nbaiot",
+    "iiot2025",
+    "ciciot2023"
+   ],
+   "arms": [
+    "shared",
+    "types",
+    "types_blocks",
+    "exclusive",
+    "clusters"
+   ],
+   "methods": [
+    "local",
+    "fedavg"
+   ]
+  },
+  "merged_floods": {
+   "testbeds": [
+    "iiot2025",
+    "ciciot2023"
+   ],
+   "arms": [
+    "shared",
+    "types",
+    "exclusive"
+   ],
+   "methods": [
+    "local",
+    "fedavg"
+   ]
+  },
+  "methods": {
+   "testbeds": [
+    "nbaiot",
+    "iiot2025",
+    "ciciot2023"
+   ],
+   "arms": [
+    "shared",
+    "types",
+    "exclusive"
+   ],
+   "methods": [
+    "fedprox",
+    "fedadam",
+    "fedper"
+   ]
+  },
+  "new_testbed_checks": {
+   "testbeds": [
+    "nbaiot"
+   ],
+   "arms": [
+    "shared",
+    "types",
+    "exclusive"
+   ],
+   "methods": [
+    "local_common",
+    "local (two classes)",
+    "fedavg (two classes)"
+   ]
+  },
+  "clients": {
+   "k": {
+    "nbaiot": [
+     5
+    ],
+    "ciciot2023": [
+     5,
+     20
+    ]
+   },
+   "arms": [
+    "shared",
+    "types",
+    "exclusive"
+   ],
+   "methods": [
+    "local",
+    "fedavg"
+   ],
+   "why_not_20_on_nbaiot": "with three classes, 60 training recordings and strong skew, no partition gives each of 20 clients two classes and 1,000 rows"
+  },
+  "cluster_number": {
+   "testbeds": [
+    "nbaiot",
+    "iiot2025",
+    "ciciot2023"
+   ],
+   "arms": [
+    "clusters"
+   ],
+   "clusters": [
+    20,
+    100
+   ],
+   "methods": [
+    "local",
+    "fedavg"
+   ]
+  }
+ }
+}

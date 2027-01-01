@@ -1,0 +1,24 @@
+%% written by generate_latex_results.py
+\begin{table}[!htbp]
+\caption{The Cluster Arm Compared with the Shared and the Exclusive Arm (Macro-F1, 95\% CI in Brackets)}
+\label{tab:clusters}
+\footnotesize
+\centering
+
+\begin{tblr}{width=\textwidth,colsep=2pt,colspec={X[0.85,l] X[0.65,c] X[1.45,c] X[1.8,c] X[1.7,c] X[0.6,c]},hlines,vlines,rowsep=1pt,rows={valign=m},cells={font=\footnotesize},}
+\textbf{Testbed} & \textbf{Clusters} & \textbf{Gain Against Shared} & \textbf{Gain Against Exclusive, $\delta_{\mathrm{clu}}$} & \textbf{Decision} & \textbf{Purity\textsuperscript{a}} \\
+DataSense & 20 & 0.202 [0.189, 0.227] & 0.100 [0.086, 0.117] & Above zero, relevant & 0.68 \\
+ & 50 & 0.191 [0.178, 0.216] & 0.089 [0.077, 0.104] & Above zero, relevant & 0.74 \\
+ & 100 & 0.156 [0.144, 0.179] & 0.053 [0.047, 0.065] & Above zero, relevant & 0.76 \\
+CICIoT2023 & 20 & 0.249 [0.233, 0.270] & 0.147 [0.132, 0.163] & Above zero, relevant & 0.86 \\
+ & 50 & 0.203 [0.189, 0.220] & 0.101 [0.085, 0.115] & Above zero, relevant & 0.93 \\
+ & 100 & 0.163 [0.143, 0.183] & 0.061 [0.042, 0.077] & Above zero, relevant & 0.94 \\
+N-BaIoT & 20 & 0.167 [0.142, 0.208] & 0.042 [0.019, 0.064] & Above zero, relevant & 0.81 \\
+ & 50 & 0.115 [0.095, 0.144] & $-$0.009 [$-$0.022, $-$0.002] & Below zero, size undecided & 0.82 \\
+ & 100 & 0.081 [0.061, 0.108] & $-$0.043 [$-$0.061, $-$0.031] & Below zero, relevant & 0.87 \\
+\end{tblr}
+
+\vspace{3pt}
+\footnotesize
+\textsuperscript{a} Share of rows that belong to the most frequent attack type of their cluster, mean over the attack classes. It is computed afterwards and not used by the rule.
+\end{table}

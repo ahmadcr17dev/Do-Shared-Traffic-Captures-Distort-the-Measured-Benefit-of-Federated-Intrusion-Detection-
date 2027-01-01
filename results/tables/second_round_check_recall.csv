@@ -1,0 +1,61 @@
+testbed,group,method,arm,rows,recall,as_benign,other_flood_class
+DataSense,attack not held on any port,fedavg,exclusive,489359.0000,0.9710,0.0213,0.0002
+DataSense,attack not held on any port,fedavg,shared,489359.0000,0.9776,0.0177,0.0002
+DataSense,attack not held on any port,fedavg,types,489359.0000,0.9745,0.0216,0.0001
+DataSense,attack not held on any port,local,exclusive,489359.0000,0.5666,0.2086,0.1403
+DataSense,attack not held on any port,local,shared,489359.0000,0.9566,0.0223,0.0109
+DataSense,attack not held on any port,local,types,489359.0000,0.6032,0.2037,0.1168
+DataSense,class not held,fedavg,exclusive,286211.0000,0.9553,0.0267,0.0005
+DataSense,class not held,fedavg,shared,286211.0000,0.9726,0.0231,0.0005
+DataSense,class not held,fedavg,types,286211.0000,0.9681,0.0253,0.0004
+DataSense,class not held,local,exclusive,286211.0000,0.0001,0.5168,0.2386
+DataSense,class not held,local,shared,286211.0000,0.0015,0.3813,0.3103
+DataSense,class not held,local,types,286211.0000,0.0002,0.5266,0.2470
+DataSense,only another port held,fedavg,exclusive,23776.0000,0.8373,0.1216,0.0004
+DataSense,only another port held,fedavg,shared,23776.0000,0.8709,0.0960,0.0004
+DataSense,only another port held,fedavg,types,23776.0000,0.8484,0.1217,0.0002
+DataSense,only another port held,local,exclusive,23776.0000,0.6949,0.2440,0.0037
+DataSense,only another port held,local,shared,23776.0000,0.8993,0.0638,0.0003
+DataSense,only another port held,local,types,23776.0000,0.6933,0.2185,0.0001
+DataSense,type held,fedavg,exclusive,1578054.0000,0.9890,0.0066,0.0002
+DataSense,type held,fedavg,shared,1578054.0000,0.9931,0.0058,0.0002
+DataSense,type held,fedavg,types,1578054.0000,0.9923,0.0063,0.0002
+DataSense,type held,local,exclusive,1578054.0000,0.9766,0.0139,0.0031
+DataSense,type held,local,shared,1578054.0000,0.9917,0.0058,0.0004
+DataSense,type held,local,types,1578054.0000,0.9928,0.0056,0.0003
+DataSense,"type not held, class held",fedavg,exclusive,513135.0000,0.9611,0.0279,0.0002
+DataSense,"type not held, class held",fedavg,shared,513135.0000,0.9691,0.0232,0.0002
+DataSense,"type not held, class held",fedavg,types,513135.0000,0.9660,0.0284,0.0002
+DataSense,"type not held, class held",local,exclusive,513135.0000,0.5870,0.2081,0.1290
+DataSense,"type not held, class held",local,shared,513135.0000,0.9538,0.0248,0.0108
+DataSense,"type not held, class held",local,types,513135.0000,0.6189,0.2042,0.1068
+CICIoT2023,attack not held on any port,fedavg,exclusive,680130.0000,0.9074,0.0126,0.0781
+CICIoT2023,attack not held on any port,fedavg,shared,680130.0000,0.9574,0.0169,0.0247
+CICIoT2023,attack not held on any port,fedavg,types,680130.0000,0.9083,0.0145,0.0765
+CICIoT2023,attack not held on any port,local,exclusive,680130.0000,0.5111,0.2320,0.2067
+CICIoT2023,attack not held on any port,local,shared,680130.0000,0.9439,0.0280,0.0267
+CICIoT2023,attack not held on any port,local,types,680130.0000,0.5201,0.2043,0.2207
+CICIoT2023,class not held,fedavg,exclusive,247500.0000,0.9824,0.0035,0.0126
+CICIoT2023,class not held,fedavg,shared,247500.0000,0.9909,0.0045,0.0040
+CICIoT2023,class not held,fedavg,types,247500.0000,0.9845,0.0037,0.0112
+CICIoT2023,class not held,local,exclusive,247500.0000,0.0007,0.4825,0.1383
+CICIoT2023,class not held,local,shared,247500.0000,0.0010,0.2276,0.2886
+CICIoT2023,class not held,local,types,247500.0000,0.0007,0.4715,0.1336
+CICIoT2023,only another port held,fedavg,exclusive,0.0000,,,
+CICIoT2023,only another port held,fedavg,shared,0.0000,,,
+CICIoT2023,only another port held,fedavg,types,0.0000,,,
+CICIoT2023,only another port held,local,exclusive,0.0000,,,
+CICIoT2023,only another port held,local,shared,0.0000,,,
+CICIoT2023,only another port held,local,types,0.0000,,,
+CICIoT2023,type held,fedavg,exclusive,1646370.0000,0.9951,0.0021,0.0020
+CICIoT2023,type held,fedavg,shared,1646370.0000,0.9963,0.0022,0.0012
+CICIoT2023,type held,fedavg,types,1646370.0000,0.9956,0.0021,0.0019
+CICIoT2023,type held,local,exclusive,1646370.0000,0.9779,0.0120,0.0064
+CICIoT2023,type held,local,shared,1646370.0000,0.9946,0.0031,0.0017
+CICIoT2023,type held,local,types,1646370.0000,0.9947,0.0035,0.0014
+CICIoT2023,"type not held, class held",fedavg,exclusive,680130.0000,0.9074,0.0126,0.0781
+CICIoT2023,"type not held, class held",fedavg,shared,680130.0000,0.9574,0.0169,0.0247
+CICIoT2023,"type not held, class held",fedavg,types,680130.0000,0.9083,0.0145,0.0765
+CICIoT2023,"type not held, class held",local,exclusive,680130.0000,0.5111,0.2320,0.2067
+CICIoT2023,"type not held, class held",local,shared,680130.0000,0.9439,0.0280,0.0267
+CICIoT2023,"type not held, class held",local,types,680130.0000,0.5201,0.2043,0.2207

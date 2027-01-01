@@ -1,0 +1,10 @@
+testbed,class,type_part,recording_part,whole
+DataSense,Benign,0.0186,0.0008,0.0194
+DataSense,DDoS,0.1161,0.0294,0.1456
+DataSense,DoS,0.1723,0.0095,0.1818
+DataSense,Reconnaissance,0.0050,0.0024,0.0074
+DataSense,Spoofing,0.1123,0.0437,0.1560
+CICIoT2023,Benign,0.0180,0.0040,0.0220
+CICIoT2023,DDoS,0.1103,0.0096,0.1199
+CICIoT2023,DoS,0.1865,0.0447,0.2312
+CICIoT2023,Mirai,0.0303,0.0067,0.0369

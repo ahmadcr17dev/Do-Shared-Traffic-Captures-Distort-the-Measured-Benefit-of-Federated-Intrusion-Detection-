@@ -1,0 +1,13 @@
+testbed,alpha,arm,mean,median
+CICIoT2023,0.3000,exclusive,0.5699,0.5833
+CICIoT2023,0.3000,shared,0.9698,1.0000
+CICIoT2023,0.3000,types,0.5699,0.5833
+CICIoT2023,5.0000,exclusive,0.7137,0.7143
+CICIoT2023,5.0000,shared,1.0000,1.0000
+CICIoT2023,5.0000,types,0.7137,0.7143
+DataSense,0.3000,exclusive,0.4494,0.3333
+DataSense,0.3000,shared,0.9195,1.0000
+DataSense,0.3000,types,0.4494,0.3333
+DataSense,5.0000,exclusive,0.5015,0.3333
+DataSense,5.0000,shared,0.9857,1.0000
+DataSense,5.0000,types,0.5015,0.3333

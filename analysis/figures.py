@@ -3,7 +3,7 @@
     python analysis/attack_type_control.py     # first: writes the tables that this script reads
     python analysis/figures.py
 
-Writes PDF (vector) and PNG files to results/figures/. Fig. 1 is an illustration without data.
+Writes PDF (vector) and PNG files to results/figures/second_round/. Figures of the paper: see paper_tables_and_figures.py. Fig. 1 is an illustration without data.
 """
 import matplotlib
 matplotlib.use("Agg")
@@ -15,7 +15,7 @@ from matplotlib.patches import Rectangle
 from attack_type_control import load_second
 from gains import ROOT, TESTBEDS as NAME
 
-OUT = ROOT / "results" / "figures"
+OUT = ROOT / "results" / "figures" / "second_round"
 ARMS = ["shared", "types", "exclusive"]
 INK,GREY,BLUE,ORANGE,PURPLE='#191919','#555555','#257de0','#f47230','#7a5195'; TINT={BLUE:'#9dc5f1',ORANGE:'#fac0a2'}
 plt.rcParams.update({'font.family':'sans-serif','font.sans-serif':['Arial','Helvetica','Liberation Sans','DejaVu Sans'],'font.size':8,'axes.labelsize':8,'axes.titlesize':8,'xtick.labelsize':8,'ytick.labelsize':8,'legend.fontsize':8,

@@ -1,0 +1,25 @@
+%% written by generate_latex_results.py
+\begin{table}[!htbp]
+\caption{Recordings per Class: All, Those with Training Rows, New Ones for Testing, and Attack Types in Training}
+\label{tab:data}
+\footnotesize
+\centering
+
+\begin{tblr}{width=\textwidth,colsep=2pt,colspec={X[1.75,l] X[0.55,c] X[0.8,c] X[0.65,c] X[0.75,c] X[0.55,c] X[0.8,c] X[0.65,c] X[0.75,c] X[0.55,c] X[0.8,c] X[0.65,c] X[0.75,c] },hlines,vlines,rowsep=1pt,rows={valign=m},cells={font=\footnotesize},}
+ & \SetCell[c=4]{c}\textbf{DataSense} &  &  &  & \SetCell[c=4]{c}\textbf{CICIoT2023 (pieces)} &  &  &  & \SetCell[c=4]{c}\textbf{N-BaIoT (files)} &  &  &  \\
+\textbf{Class} & \textbf{All} & \textbf{Train} & \textbf{New} & \textbf{Types} & \textbf{All} & \textbf{Train} & \textbf{New} & \textbf{Types} & \textbf{All} & \textbf{Train} & \textbf{New} & \textbf{Types} \\
+DDoS & 78 & 65 & 13 & 25 & 176 & 145 & 31 & 12 & -- & -- & -- & -- \\
+DoS & 126 & 105 & 21 & 37 & 38 & 31 & 7 & 4 & -- & -- & -- & -- \\
+Reconnaissance & 233 & 193 & 40 & 9 & 5 & \SetCell[c=3]{c}dropped &  &  & -- & -- & -- & -- \\
+Spoofing & 60 & 49 & 11 & 3 & 3 & \SetCell[c=3]{c}dropped &  &  & -- & -- & -- & -- \\
+Mirai & 16 & \SetCell[c=3]{c}dropped &  &  & 76 & 62 & 14 & 3 & 35 & 25 & 10 & 5 \\
+Brute force & 8 & \SetCell[c=3]{c}dropped &  &  & 1 & \SetCell[c=3]{c}dropped &  &  & -- & -- & -- & -- \\
+Web & 5 & \SetCell[c=3]{c}dropped &  &  & 6 & \SetCell[c=3]{c}dropped &  &  & -- & -- & -- & -- \\
+Gafgyt & -- & -- & -- & -- & -- & -- & -- & -- & 45 & 34\textsuperscript{b} & 10 & 5 \\
+Benign & 1 & 470\textsuperscript{a} & 184\textsuperscript{a} & -- & 4 & 1{,}200\textsuperscript{a} & 482\textsuperscript{a} & -- & 9 & 768\textsuperscript{a} & 333\textsuperscript{a} & -- \\
+\end{tblr}
+
+\vspace{3pt}
+\footnotesize
+\textsuperscript{a} Blocks: 60\,s in the first two testbeds, 500 rows in N-BaIoT. A dash means that the class does not exist in the testbed. \textsuperscript{b} One file had no rows left after duplicates were removed.
+\end{table}

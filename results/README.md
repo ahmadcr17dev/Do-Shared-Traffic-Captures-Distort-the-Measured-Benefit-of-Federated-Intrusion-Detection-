@@ -26,3 +26,19 @@
 
 - `role`: `types` (main setting), `common_scaling` (local-only clients with the common standardisation), `two_classes`, `clients` (5 and 20 clients).
 - `arm`: `exclusive`, `types` (type-matched) or `shared`; `k`: number of clients; `method`: `local`, `fedavg` or `local_common`.
+
+## Third round (1 January 2027)
+
+`phase3_results.zip` holds the folder `results/` of the Kaggle output:
+
+| File | Content |
+|---|---|
+| `raw_results.csv` | One row per run, client and test set, with all scores |
+| `confusions.parquet`, `partitions.parquet` | As in the earlier rounds, for all three testbeds (`nbaiot` is N-BaIoT) |
+| `gains.csv`, `confidence_intervals.csv`, `statistical_tests.csv`, `recall_by_group.csv` | Analysis of the notebook |
+| `hypotheses.json` | Answers to the four hypotheses. H1, H2 and H3 are supported, H4 (the cluster rule) is not |
+| `data_quality_report.json`, `partition_validation.json`, `reproducibility.json`, `experiment_config.json`, `experiment_log.txt` | Checks, settings, versions, log |
+| `figures/` | Figures drawn by the notebook; not those of the paper |
+
+- `stage`: `main`, `merged_floods` (DoS and DDoS as one class), `methods`, `new_testbed_checks`, `clients`, `cluster_number`.
+- `arm`: `shared`, `types`, `types_blocks`, `exclusive`, `clusters`; `clusters` also gives the number of clusters per class.

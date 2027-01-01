@@ -1,0 +1,13 @@
+testbed,class,training_rows,training_units,attack_types,filed_recordings_in_training,new_test_rows,new_test_units
+DataSense,Benign,100369,882,0,0,36046,269
+DataSense,DDoS,14179,65,25,65,3656,13
+DataSense,DoS,18063,145,42,105,3854,31
+DataSense,Reconnaissance,61845,193,9,193,14701,40
+DataSense,Spoofing,6081,49,3,49,1563,11
+CICIoT2023,Benign,100201,1438,0,0,43788,534
+CICIoT2023,DDoS,60716,145,12,145,15261,31
+CICIoT2023,DoS,13363,66,7,31,3549,15
+CICIoT2023,Mirai,26027,62,3,62,6930,14
+N-BaIoT,Benign,100402,768,0,0,51282,333
+N-BaIoT,Gafgyt,45725,34,5,34,15374,10
+N-BaIoT,Mirai,54312,25,5,25,25570,10

@@ -1,0 +1,13 @@
+analysis,testbed,contrast,test,pairs,p,p_holm,note
+"main, DataSense",DataSense,whole,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, DataSense",DataSense,type_part,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, DataSense",DataSense,recording_part,"exact Wilcoxon signed-rank, two-sided",10,0.013671875,0.029296875,descriptive only: the pairs share one pool of recordings
+"main, DataSense",DataSense,cluster_change,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, CICIoT2023",CICIoT2023,whole,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, CICIoT2023",CICIoT2023,type_part,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, CICIoT2023",CICIoT2023,recording_part,"exact Wilcoxon signed-rank, two-sided",10,0.009765625,0.029296875,descriptive only: the pairs share one pool of recordings
+"main, CICIoT2023",CICIoT2023,cluster_change,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, N-BaIoT",N-BaIoT,whole,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, N-BaIoT",N-BaIoT,type_part,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
+"main, N-BaIoT",N-BaIoT,recording_part,"exact Wilcoxon signed-rank, two-sided",10,0.6953125,0.6953125,descriptive only: the pairs share one pool of recordings
+"main, N-BaIoT",N-BaIoT,cluster_change,"exact Wilcoxon signed-rank, two-sided",10,0.001953125,0.005859375,descriptive only: the pairs share one pool of recordings
